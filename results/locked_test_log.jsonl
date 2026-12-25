@@ -1,0 +1,1 @@
+{"time_utc": "2026-12-05T03:24Z", "ckpt": "runs_arena/bt-e/train/best.pt", "reason": "stage 1 final checkpoint (bt-e), chosen 2026-12-05 on val69: best on the 22 survivable attacks", "survival_rate": 0.923, "mean_hits": 11.096, "mean_hp_lost": 44.543, "no_hit_rate": 0.673, "runs": 208}

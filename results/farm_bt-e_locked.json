@@ -1,0 +1,1886 @@
+{
+ "ckpt": "runs_arena/bt-e/train/best.pt",
+ "split": "locked",
+ "survival_rate": 0.923,
+ "mean_hits": 11.096,
+ "mean_hp_lost": 44.543,
+ "no_hit_rate": 0.673,
+ "runs": 208,
+ "startup_s": 7.9,
+ "play_s": 257.6,
+ "decisions_per_s": 295,
+ "results": [
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9000,
+   "hits": 2,
+   "first_hit": 160,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 14.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9002,
+   "hits": 1,
+   "first_hit": 106,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9003,
+   "hits": 1,
+   "first_hit": 117,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9004,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9005,
+   "hits": 1,
+   "first_hit": 123,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9006,
+   "hits": 1,
+   "first_hit": 177,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9007,
+   "hits": 1,
+   "first_hit": 98,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9009,
+   "hits": 4,
+   "first_hit": 133,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 24.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9010,
+   "hits": 1,
+   "first_hit": 146,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9012,
+   "hits": 1,
+   "first_hit": 134,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9013,
+   "hits": 1,
+   "first_hit": 97,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9014,
+   "hits": 2,
+   "first_hit": 106,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 14.0
+  },
+  {
+   "attack": "sans_bonegap2",
+   "seed": 9015,
+   "hits": 3,
+   "first_hit": 146,
+   "steps": 218,
+   "survived": true,
+   "hp_lost": 21.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9000,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9003,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9004,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9006,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9007,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9009,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9010,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9012,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9013,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9014,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab1",
+   "seed": 9015,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 302,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9000,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9003,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9004,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9006,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9007,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9009,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9010,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9012,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9013,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9014,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab2",
+   "seed": 9015,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9000,
+   "hits": 2,
+   "first_hit": 46,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 14.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9002,
+   "hits": 1,
+   "first_hit": 108,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9003,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9004,
+   "hits": 1,
+   "first_hit": 109,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9005,
+   "hits": 1,
+   "first_hit": 87,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9006,
+   "hits": 1,
+   "first_hit": 46,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9007,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9009,
+   "hits": 2,
+   "first_hit": 46,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 14.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9010,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9012,
+   "hits": 1,
+   "first_hit": 88,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9013,
+   "hits": 1,
+   "first_hit": 67,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9014,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_bonestab3",
+   "seed": 9015,
+   "hits": 3,
+   "first_hit": 46,
+   "steps": 203,
+   "survived": true,
+   "hp_lost": 21.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9000,
+   "hits": 142,
+   "first_hit": 119,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 552.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9001,
+   "hits": 142,
+   "first_hit": 119,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 550.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9002,
+   "hits": 142,
+   "first_hit": 119,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 546.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9003,
+   "hits": 142,
+   "first_hit": 119,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 549.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9004,
+   "hits": 137,
+   "first_hit": 121,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 539.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9005,
+   "hits": 137,
+   "first_hit": 121,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 532.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9006,
+   "hits": 137,
+   "first_hit": 121,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 538.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9007,
+   "hits": 137,
+   "first_hit": 121,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 536.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9008,
+   "hits": 136,
+   "first_hit": 137,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 535.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9009,
+   "hits": 136,
+   "first_hit": 137,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 530.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9010,
+   "hits": 136,
+   "first_hit": 137,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 536.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9011,
+   "hits": 136,
+   "first_hit": 137,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 530.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9012,
+   "hits": 137,
+   "first_hit": 133,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 536.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9013,
+   "hits": 137,
+   "first_hit": 133,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 538.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9014,
+   "hits": 137,
+   "first_hit": 133,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 538.0
+  },
+  {
+   "attack": "sans_final",
+   "seed": 9015,
+   "hits": 137,
+   "first_hit": 133,
+   "steps": 1578,
+   "survived": false,
+   "hp_lost": 536.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9000,
+   "hits": 1,
+   "first_hit": 230,
+   "steps": 286,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 275,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 293,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9003,
+   "hits": 1,
+   "first_hit": 206,
+   "steps": 263,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9004,
+   "hits": 1,
+   "first_hit": 224,
+   "steps": 299,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 286,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9006,
+   "hits": 1,
+   "first_hit": 201,
+   "steps": 311,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9007,
+   "hits": 2,
+   "first_hit": 104,
+   "steps": 263,
+   "survived": true,
+   "hp_lost": 14.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9008,
+   "hits": 1,
+   "first_hit": 218,
+   "steps": 274,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9009,
+   "hits": 2,
+   "first_hit": 104,
+   "steps": 293,
+   "survived": true,
+   "hp_lost": 14.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9010,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 269,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9011,
+   "hits": 6,
+   "first_hit": 100,
+   "steps": 304,
+   "survived": true,
+   "hp_lost": 38.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9012,
+   "hits": 1,
+   "first_hit": 242,
+   "steps": 298,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9013,
+   "hits": 1,
+   "first_hit": 200,
+   "steps": 275,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9014,
+   "hits": 1,
+   "first_hit": 270,
+   "steps": 317,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi1",
+   "seed": 9015,
+   "hits": 5,
+   "first_hit": 104,
+   "steps": 299,
+   "survived": true,
+   "hp_lost": 31.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9000,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 313,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 334,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 346,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9003,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 328,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9004,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 352,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 295,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9006,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 331,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9007,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 331,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 325,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9009,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 292,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9010,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 334,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 298,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9012,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 328,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9013,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 319,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9014,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 319,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi2",
+   "seed": 9015,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 313,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9000,
+   "hits": 2,
+   "first_hit": 180,
+   "steps": 227,
+   "survived": true,
+   "hp_lost": 14.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9001,
+   "hits": 3,
+   "first_hit": 100,
+   "steps": 233,
+   "survived": true,
+   "hp_lost": 21.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 263,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9003,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9004,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 305,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 263,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9006,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 239,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9007,
+   "hits": 5,
+   "first_hit": 110,
+   "steps": 290,
+   "survived": true,
+   "hp_lost": 27.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9008,
+   "hits": 2,
+   "first_hit": 222,
+   "steps": 287,
+   "survived": true,
+   "hp_lost": 14.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9009,
+   "hits": 4,
+   "first_hit": 125,
+   "steps": 305,
+   "survived": true,
+   "hp_lost": 20.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9010,
+   "hits": 1,
+   "first_hit": 192,
+   "steps": 257,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9011,
+   "hits": 1,
+   "first_hit": 208,
+   "steps": 293,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9012,
+   "hits": 1,
+   "first_hit": 149,
+   "steps": 275,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9013,
+   "hits": 2,
+   "first_hit": 215,
+   "steps": 266,
+   "survived": true,
+   "hp_lost": 10.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9014,
+   "hits": 1,
+   "first_hit": 235,
+   "steps": 245,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_multi3",
+   "seed": 9015,
+   "hits": 1,
+   "first_hit": 93,
+   "steps": 317,
+   "survived": true,
+   "hp_lost": 7.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9000,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9003,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9004,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9006,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9007,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9009,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9010,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9012,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9013,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9014,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblaster",
+   "seed": 9015,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 278,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9000,
+   "hits": 1,
+   "first_hit": 104,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 11.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9003,
+   "hits": 1,
+   "first_hit": 111,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 11.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9004,
+   "hits": 5,
+   "first_hit": 233,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 23.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9006,
+   "hits": 5,
+   "first_hit": 149,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 23.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9007,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9009,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9010,
+   "hits": 1,
+   "first_hit": 258,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 11.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9012,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9013,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9014,
+   "hits": 1,
+   "first_hit": 258,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 11.0
+  },
+  {
+   "attack": "sans_platformblasterfast",
+   "seed": 9015,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 260,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9000,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9003,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9004,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9006,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9007,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9009,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9010,
+   "hits": 3,
+   "first_hit": 190,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 17.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9012,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9013,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9014,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_platforms3",
+   "seed": 9015,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 248,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9000,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9003,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9004,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9006,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9007,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9009,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9010,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9012,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9013,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9014,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster1",
+   "seed": 9015,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 262,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9000,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9001,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9002,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9003,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9004,
+   "hits": 5,
+   "first_hit": 133,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 23.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9005,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9006,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9007,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9008,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9009,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9010,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9011,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9012,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9013,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9014,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  },
+  {
+   "attack": "sans_randomblaster2",
+   "seed": 9015,
+   "hits": 0,
+   "first_hit": null,
+   "steps": 259,
+   "survived": true,
+   "hp_lost": 0.0
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+torch
+numpy<2
+Pillow
+imageio
+imageio-ffmpeg
+playwright
+matplotlib
+pytest
